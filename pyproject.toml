@@ -1,0 +1,30 @@
+[project]
+name = "gym-form-checker"
+version = "0.1.0"
+description = "Edge-AI gym rep counter and form checker (MediaPipe / Jetson poseNet)"
+readme = "README.md"
+authors = [
+    { name = "Parth", email = "parthsvault@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "mediapipe>=1.2.3",
+    "numpy>=2.5.5",
+    "opencv-python>=5.1.0.95",
+]
+
+[project.scripts]
+gymform = "gymform.app:main"
+
+[build-system]
+requires = ["uv_build>=0.12.22,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.uv.build-backend]
+module-name = "gymform"
+module-root = ""

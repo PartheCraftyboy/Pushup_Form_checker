@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Annotated videos
+output/
+
+# Local media and downloaded models
+*.mp4
+models/
+.pytest_cache/
